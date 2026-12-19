@@ -1,0 +1,16 @@
+{
+  "latest_version": "2.4.2",
+  "min_required_version": "2.4.0",
+  "yt_dlp_version": "2026.12.12",
+  "release_date": "2026-12-19",
+  "mandatory": false,
+  "release_notes": [
+    "ترقية محرك التنزيل yt-dlp إلى الإصدار 2026.12.12 لضمان أعلى توافق واستقرار مع جميع المنصات.",
+    "تضمين جميع تحسينات تبويب الصوت المستقل ومثبّت ويندوز الرسمي وأيقونة التطبيق الموحدة."
+  ],
+  "downloads": {
+    "windows": "https://github.com/ahmed-ali-2024/v_downloader_site/releases/latest/download/V_Downloader-Windows-Setup.exe",
+    "linux": "https://github.com/ahmed-ali-2024/v_downloader_site/releases/latest/download/V_Downloader-Linux-x64.tar.gz"
+  },
+  "site_url": "https://ahmed-ali-2024.github.io/v_downloader_site/"
+}
